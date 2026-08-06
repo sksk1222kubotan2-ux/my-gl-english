@@ -1,0 +1,9 @@
+{
+  "name": "My GL English",
+  "short_name": "GL English",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f3fa",
+  "theme_color": "#76549f",
+  "lang": "ja"
+}
